@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/notferuz/Desktop/Urist/frontend/app/layout\":[\"static/media/21350d82a1f187e9-s.p.woff2\",\"static/media/e4af272ccee01ff0-s.p.woff2\",\"static/media/875ae681bfde4580-s.p.woff2\",\"static/media/4c9affa5bc8f420e-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
