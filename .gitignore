@@ -9,9 +9,12 @@ __pycache__/
 
 # Build outputs
 .next/
+.next/**
 dist/
 build/
 *.egg-info/
+frontend/.next/
+admin/.next/
 
 # Environment variables
 .env
